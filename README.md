@@ -32,5 +32,5 @@ Este portafolio sirve como carta de presentación profesional y demuestra el dom
 ## 🚀 Cómo ejecutar el proyecto
 1. Clona este repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/mi-portafolio.git
+   git clone https://github.com/jimmy-portafolio/Proyecto-sitio-web-portafolio-personal.git
 
