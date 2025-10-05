@@ -15,53 +15,11 @@ Este portafolio sirve como carta de presentación profesional y demuestra el dom
 
 
 ## visualizar
-![Perro](./public/portada.png)
+![portada](./public/portada.png)
 
 
 ## 📁 Estructura
-src/
-  assets/
-      images/
-            proyectos/
-                  ecommerce-grande.png     ← Imagen grande para detalle
-                  ecommerce-pequemo.png    ← Miniatura para lista
-                  tareas-grande.png
-                  tareas-pequenio.png
-                  blog-grande.png
-                  blog-pequenio.png
-
-  components/
-        Header.jsx           ← Navegación principal
-        Header.css
-        Footer.jsx           ← Pie de página
-        Footer.css
-  pages/
-        Inicio.jsx           ← Página principal
-        Inicio.css
-
-        Proyectos.jsx        ← Portafolio de trabajos
-        Proyectos.css
-
-            ProyectoEcommerce.jsx   ← Detalle e-commerce
-            ProyectoTareas.jsx      ← Detalle app tareas
-            ProyectoBlog.jsx        ← Detalle blog
-            ProyectoDetalle.css     ← Estilos compartidos para los 3 proyectos
-
-        SobreMi.jsx          ← Información personal
-        SobreMi.css
-
-        Contacto.jsx         ← Formulario de contacto
-        Contacto.css
-
-        NotFound.jsx         ← Página 404
-        NotFound.css
-
-  App.jsx          ← Componente principal
-  App.css          ← Estilos globales
-  main.jsx         ← Punto de entrada
-
-
----
+![estructura](./public/estructura.png)
 
 ## ⚙️ Tecnologías utilizadas
 - **React.js** → estructura del sitio  
