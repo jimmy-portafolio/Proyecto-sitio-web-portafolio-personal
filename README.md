@@ -11,13 +11,6 @@ Este portafolio sirve como carta de presentación profesional y demuestra el dom
 
 ---
 
-## 📸 Visualizar
-![Portafolio](./public/portada.png)
-
-
-
----
-
 ## 📁 Estructura
 
 
