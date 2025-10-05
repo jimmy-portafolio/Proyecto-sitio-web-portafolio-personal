@@ -1,0 +1,35 @@
+.notfound-container {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #f8f9fa;
+    min-height: 26.1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.notfound-container h1 {
+    color: #e74c3c;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.notfound-container p {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-bottom: 2rem;
+}
+
+.notfound-container a {
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.notfound-container a:hover {
+    background-color: #2980b9;
+}

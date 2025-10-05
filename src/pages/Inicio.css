@@ -1,0 +1,44 @@
+.inicio-container {
+    width: 100%;
+
+    min-height: 29.1em;
+    text-align: center;
+
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio-container h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.inicio-container p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+
+.inicio-container button {
+    text-decoration: none;
+    background-color: #e74c3c;
+    color: white;
+ 
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    
+}
+
+
+.inicio-container button:hover {
+    background-color: #c0392b;
+}

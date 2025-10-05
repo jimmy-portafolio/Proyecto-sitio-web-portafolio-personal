@@ -1,0 +1,39 @@
+.sobremi-container {
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.sobremi-container h1 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.sobremi-container p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.habilidades-section {
+    margin-top: 3rem;
+}
+
+.habilidades-section h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.habilidades-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.habilidades-section li {
+    background-color: #ecf0f1;
+    margin-bottom: 0.5rem;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border-left: 4px solid #3498db;
+}

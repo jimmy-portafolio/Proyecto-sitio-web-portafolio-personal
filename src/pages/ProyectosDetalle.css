@@ -1,0 +1,97 @@
+.proyecto-detalle-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.proyecto-detalle-container .buttom-volver{
+
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+
+.proyecto-detalle-container h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.proyecto-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.proyecto-info img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.proyecto-descripcion h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.proyecto-descripcion p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.proyecto-descripcion ul {
+    margin-bottom: 2rem;
+    padding-left: 1.5rem;
+}
+
+.proyecto-descripcion li {
+    margin-bottom: 0.5rem;
+}
+
+.tecnologias {
+    margin-bottom: 2rem;
+}
+
+.tecnologias h3 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.tecnologias span {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.proyecto-descripcion button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    margin-right: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.proyecto-descripcion button:hover {
+    background-color: #219a52;
+}
+
+.proyecto-descripcion button:last-child {
+    background-color: #3498db;
+}
+
+.proyecto-descripcion button:last-child:hover {
+    background-color: #2980b9;
+}
